@@ -1,0 +1,6 @@
+Book|B101|Object-Oriented Programming in Java|Herbert Schildt|5|4|978-0071808552|Computer Science
+Book|B102|Clean Code|Robert C. Martin|3|2|978-0132350884|Software Engineering
+Book|B103|Effective Java|Joshua Bloch|4|4|978-0134685991|Programming
+Book|B104|Data Structures and Algorithms|Narasimha Karumanchi|4|4|978-8193245279|Computer Science
+Magazine|M101|IEEE Spectrum|IEEE|3|3|Vol. 63 No. 10|Monthly
+Magazine|M102|Science Reporter|CSIR-NIScPR|2|2|Nov 2026|Monthly
